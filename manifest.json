@@ -1,0 +1,12 @@
+
+{
+  "name": "APEX MUSIC",
+  "short_name": "APEX",
+  "description": "Engineered to Sound. A Dhurandhar Industries product.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080b12",
+  "theme_color": "#080b12"
+}
